@@ -1,0 +1,2 @@
+INSERT INTO courses (title, description, price, enrollments, level, category_id, instructor, language, STATUS, created_at)
+VALUES('React basics','Learn React from scratch',89.99,0,'Beginner',1,'Ahmed','en','brouillon',NOW());
